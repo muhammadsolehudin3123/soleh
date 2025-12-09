@@ -1,0 +1,7 @@
+{
+  "name": "Soleh RSU ERP",
+  "description": "Sistem Manajemen Rumah Sakit (Hospital ERP) sederhana dengan dashboard, manajemen pasien, dan asisten medis berbasis AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
